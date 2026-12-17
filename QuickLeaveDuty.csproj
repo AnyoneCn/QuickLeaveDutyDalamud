@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>1.0.0.0</Version>
+    <Author>AnyoneCn</Author>
+    <Name>一键退出副本</Name>
+    <Punchline>在副本内一键完成“任务菜单 → 退出 → 是”。</Punchline>
+    <Description>轻量的 FFXIV 一键退出副本工具。
+在副本内点击一次按钮，或输入 /qld，即可自动打开任务菜单、选择“退出”，并在游戏的确认框中选择“是”。
+不发送模拟键鼠输入，不使用内存补丁，只通过 Dalamud 和游戏自身的界面回调完成操作。</Description>
+    <RepoUrl>https://github.com/AnyoneCn/QuickLeaveDutyDalamud</RepoUrl>
+    <IconUrl>https://raw.githubusercontent.com/AnyoneCn/QuickLeaveDutyDalamud/master/Data/quickleaveduty.png</IconUrl>
+    <ApplicableVersion>any</ApplicableVersion>
+    <Tags>duty;leave;exit;qol</Tags>
+    <!-- The Chinese launcher keeps its Dalamud files in a different folder. -->
+    <DalamudLibPath Condition="!Exists('$(DalamudLibPath)Dalamud.dll') and Exists('$(appdata)\XIVLauncherCN\addon\Hooks\dev\Dalamud.dll')">$(appdata)\XIVLauncherCN\addon\Hooks\dev\</DalamudLibPath>
+    <!-- Dalamud.NET.Sdk builds AssemblySearchPaths before a project can override DalamudLibPath. -->
+    <AssemblySearchPaths>$(AssemblySearchPaths);$(DalamudLibPath)</AssemblySearchPaths>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="Data\quickleaveduty.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Visible>false</Visible>
+    </Content>
+  </ItemGroup>
+</Project>

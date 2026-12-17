@@ -1,0 +1,29 @@
+[
+    {
+        "Author": "AnyoneCn",
+        "Name": "一键退出副本",
+        "Punchline": "在副本内一键完成“任务菜单 → 退出 → 是”。",
+        "Description": "轻量的 FFXIV 一键退出副本工具。\n在副本内点击一次按钮，或输入 /qld，即可自动打开任务菜单、选择“退出”，并在游戏的确认框中选择“是”。\n不发送模拟键鼠输入，不使用内存补丁，只通过 Dalamud 和游戏自身的界面回调完成操作。",
+        "InternalName": "QuickLeaveDuty",
+        "AssemblyVersion": "1.0.0.0",
+        "RepoUrl": "https://github.com/AnyoneCn/QuickLeaveDutyDalamud",
+        "ApplicableVersion": "any",
+        "Tags": [
+            "duty",
+            "leave",
+            "exit",
+            "qol"
+        ],
+        "DalamudApiLevel": 15,
+        "LoadPriority": 0,
+        "IconUrl": "https://raw.githubusercontent.com/AnyoneCn/QuickLeaveDutyDalamud/master/Data/quickleaveduty.png",
+        "DownloadLinkInstall": "https://github.com/AnyoneCn/QuickLeaveDutyDalamud/raw/master/releases/QuickLeaveDuty-1.0.0.zip",
+        "IsHide": false,
+        "IsTestingExclusive": false,
+        "DownloadLinkTesting": "https://github.com/AnyoneCn/QuickLeaveDutyDalamud/raw/master/releases/QuickLeaveDuty-1.0.0.zip",
+        "DownloadLinkUpdate": "https://github.com/AnyoneCn/QuickLeaveDutyDalamud/raw/master/releases/QuickLeaveDuty-1.0.0.zip",
+        "DownloadCount": 0,
+        "LastUpdate": 1797525534,
+        "Changelog": "首次发布：一键退出副本。"
+    }
+]
